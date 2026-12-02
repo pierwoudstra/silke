@@ -11,7 +11,7 @@ function setup() {
   frameRate(20);
 
   // making canvas full size
-  createCanvas(windowWidth, windowHeight);
+  // createCanvas(windowWidth, windowHeight + 2000);
   let cnv = createCanvas(windowWidth, windowHeight);
   cnv.position(0, 0);
   cnv.style('display', 'block');
